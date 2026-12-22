@@ -1,18 +1,24 @@
-# Kaif Dakhve — Developer Portfolio
+### Hi, I'm Kaif Dakhve 👋
 
-Modular React + Vite + Tailwind CSS v4 portfolio with a Terminal Amber & Obsidian aesthetic, interactive System Architecture Blueprint, Live Terminal, and serverless Web3Forms contact integration.
+**Backend & Full-Stack Software Engineer** based in Mumbai, India — building production **Python / Django / DRF** backends, scalable REST APIs, and **React** web systems.
 
-## Quick Start
+🌐 **Portfolio:** [kaifdakhve.dev](https://kaifdakhve.dev)  
+💼 **LinkedIn:** [linkedin.com/in/your-exact-linkedin-handle](https://linkedin.com/in/your-exact-linkedin-handle)  
+✍️ **Writing:** _Python Under the Hood_ on [Hashnode](https://your-hashnode-url.hashnode.dev)
 
-```bash
-npm install
-cp .env.example .env
-# Open .env and paste your free Web3Forms Access Key from https://web3forms.com/
-npm run dev
-```
+---
 
-## Where to Edit Your Info
+#### What I Build
 
-- **Personal details, links, skills, projects, timeline:** `src/data/portfolioData.js`
-- **Portrait & Resume PDF:** Drop `kaif.png` and `Kaif_Dakhve_Resume.pdf` into `public/`
-- **Contact Form Email:** Set `VITE_WEB3FORMS_ACCESS_KEY` in `.env` (and in Vercel Project Settings -> Environment Variables when deploying).
+- **High-Throughput APIs:** Engineered 30+ DRF endpoints with JWT/Google OAuth, Razorpay payments, and Locust-tested ORM tuning (**6s → <1s** latency cut).
+- **Financial & ERP Backends:** Architected multi-tenant double-entry accounting systems with ledgers, vouchers, RBAC, and automated billing ([API Docs](https://erp.husnoorinfotech.in/api/docs/)).
+- **Full-Stack Web Platforms:** Shipped live healthcare, EdTech, and business platforms using Django, MySQL, React, Vite, and Tailwind CSS ([Mallika Hospital](https://mallikahospital.co.in/), [AflaakEdu](https://aflaakedu.co.in/)).
+
+---
+
+#### Core Stack
+
+- **Backend:** Python • Django • Django REST Framework • Node.js • REST APIs • JWT • RBAC
+- **Databases:** MySQL • PostgreSQL • Cloudinary
+- **Frontend:** React • Vite • Redux • Tailwind CSS • Bootstrap • JavaScript • HTML5/CSS
+- **DevOps & QA:** Docker • GitHub Actions • Locust • Postman • Vercel • Linux/cPanel
