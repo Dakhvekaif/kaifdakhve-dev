@@ -1,0 +1,29 @@
+# Kaif Dakhve
+
+> Backend & Full-Stack Software Engineer based in Mumbai, India, specializing in Python, Django, Django REST Framework (DRF), MySQL, PostgreSQL, and React.
+
+## Summary
+Kaif Dakhve is a Backend and Full-Stack Developer at Husnoor Infotech with production experience architecting RESTful APIs, double-entry accounting engines, payment integrations, and full-stack web applications. He holds a B.E. in Computer Science and Engineering (AI & ML) from G.V. Acharya Institute of Engineering and Technology (Mumbai University).
+
+## Core Technical Stack
+- **Backend & APIs:** Python, Django, Django REST Framework, Node.js, REST APIs, JWT, Google OAuth, RBAC, Razorpay Integration
+- **Databases:** MySQL, PostgreSQL, Query Optimization, Double-Entry Accounting, Cloudinary
+- **Frontend:** React, Vite, Redux, Tailwind CSS, Bootstrap, JavaScript, HTML5, CSS
+- **DevOps & QA:** Docker, GitHub Actions CI/CD, Locust Load Testing, Postman, GoDaddy cPanel, Vercel, Git
+
+## Production Systems Built
+- **Swiss Aromas E-Commerce API:** Multi-origin perfume e-commerce backend with 30+ DRF endpoints, Razorpay payment verification, CGST rounding, and Locust-verified latency reduction from 6s to <1s.
+- **Housing Society ERP & Accounting Engine:** Multi-tenant Django/DRF + MySQL accounting backend featuring double-entry ledgers, contra vouchers, automated arrears, balance sheets, RBAC, and CSV/Excel import-export. Live API docs: https://erp.husnoorinfotech.in/api/docs/
+- **Mallika Superspeciality Hospital:** High-traffic Django + React/Vite healthcare platform with doctor directories, appointment booking, an integrated chatbot, dynamic XML sitemaps, and SEO slugs. Live site: https://mallikahospital.co.in/
+- **AflaakEdu Platform:** Mobile-first React + Vite institutional web application on Vercel with student enquiry flows and teacher onboarding. Live site: https://aflaakedu.co.in/
+- **Husnoor Infotech:** Corporate web platform, DNS/SSL management, and hosting setup. Live site: https://husnoorinfotech.in/
+
+## Writing & Mentoring
+- **Python Under the Hood (Ongoing):** Technical blog series on Hashnode exploring CPython internals, memory management, references, and mutability.
+- **Mentoring:** 1-on-1 tutoring in Python fundamentals and Machine Learning concepts.
+
+## Links
+- Portfolio: https://kaifdakhve.dev
+- GitHub: https://github.com/Dakhvekaif
+- LinkedIn: https://linkedin.com/in/your-exact-linkedin-handle
+- Hashnode: https://your-hashnode-url.hashnode.dev
