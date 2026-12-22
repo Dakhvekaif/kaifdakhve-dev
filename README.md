@@ -2,7 +2,7 @@
 
 **Backend & Full-Stack Software Engineer** based in Mumbai, India — building production **Python / Django / DRF** backends, scalable REST APIs, and **React** web systems.
 
-🌐 **Portfolio:** [kaifdakhve.dev](https://kaifdakhve.dev)  
+🌐 **Portfolio:** [kaifdakhve.me](https://kaifdakhve.me)  
 💼 **LinkedIn:** [linkedin.com/in/your-exact-linkedin-handle](https://linkedin.com/in/your-exact-linkedin-handle)  
 ✍️ **Writing:** _Python Under the Hood_ on [Hashnode](https://your-hashnode-url.hashnode.dev)
 
